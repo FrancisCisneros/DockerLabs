@@ -22,7 +22,8 @@ verificación de conectividad.
 ping -c 4 IP_OBJETIVO
 ```
 
-![Reconocimiento](images/Save_Picture/informe.png)
+![Reconocimiento]<img width="1146" height="299" alt="informe" src="https://github.com/user-attachments/assets/4a575c9a-2df2-4b36-96b4-c1cea5a7b4d3" />
+
 
 ## 2. Escaneo de puertos
 
